@@ -1,8 +1,8 @@
-﻿# MonetizaÃ§Ã£o: PortfÃ³lio, Ofertas, PreÃ§os e Clientes v6.2
+# MonetizaÃ§Ã£o: PortfÃ³lio, Ofertas, PreÃ§os e Clientes v6.2
 
-Curso gratuito INEMA.CLUB: 24 aulas, oito mÃ³dulos, calculadora de orÃ§amento, trÃªs pacotes, trÃªs peÃ§as reais produzidas pelo aluno, portfÃ³lio PDF, plano de sete dias e vinte modelos de abordagem com trÃªs adaptaÃ§Ãµes prÃ³prias. Estimativa: 12â€“18 horas com peÃ§as existentes; produÃ§Ã£o de peÃ§as novas exige tempo adicional.
+Curso gratuito ARCKHÉ: 24 aulas, oito mÃ³dulos, calculadora de orÃ§amento, trÃªs pacotes, trÃªs peÃ§as reais produzidas pelo aluno, portfÃ³lio PDF, plano de sete dias e vinte modelos de abordagem com trÃªs adaptaÃ§Ãµes prÃ³prias. Estimativa: 12â€“18 horas com peÃ§as existentes; produÃ§Ã£o de peÃ§as novas exige tempo adicional.
 
-Rita, Celso, EstÃºdio Linha e Bruma sÃ£o fictÃ­cios. PreÃ§os pÃºblicos sÃ£o exemplos datados e nÃ£o recomendaÃ§Ãµes. Taxas da calculadora sÃ£o premissas de simulaÃ§Ã£o, nÃ£o orientaÃ§Ã£o tributÃ¡ria. O curso nÃ£o promete renda, envia mensagens, abre empresas ou realiza pagamentos. Os cursos INEMA sÃ£o gratuitos.
+Rita, Celso, EstÃºdio Linha e Bruma sÃ£o fictÃ­cios. PreÃ§os pÃºblicos sÃ£o exemplos datados e nÃ£o recomendaÃ§Ãµes. Taxas da calculadora sÃ£o premissas de simulaÃ§Ã£o, nÃ£o orientaÃ§Ã£o tributÃ¡ria. O curso nÃ£o promete renda, envia mensagens, abre empresas ou realiza pagamentos. Os cursos ARCKHÉ sÃ£o gratuitos.
 
 IlustraÃ§Ãµes do recurso nativo do Codex solicitado pelo usuÃ¡rio. A ferramenta nÃ£o oferece seletor ou confirmaÃ§Ã£o da versÃ£o 2.5. Progresso de leitura nÃ£o comprova execuÃ§Ã£o dos exercÃ­cios. NÃ£o hÃ¡ videoaulas gravadas ou casos comerciais reais simulados como resultados.
 
@@ -10,7 +10,7 @@ ReconstruÃ§Ã£o: python3 montar-apoio.py; python3 montar.py.
 
 ## English / EspaÃ±ol
 
-[English](https://inematds.github.io/curso-monetizacao-criadores/en/) Â· [EspaÃ±ol](https://inematds.github.io/curso-monetizacao-criadores/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/en/) Â· [EspaÃ±ol](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraÃ§Ãµes originais compartilhadas; progresso e anotaÃ§Ãµes separados por idioma.
 
@@ -26,14 +26,14 @@ Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos s
 
 EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o simuladas, nÃ£o testes com alunos reais.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ
 
 - [Ficha completa deste curso](https://www.inema.club/cursos/300-monetizacao-portfolio-ofertas-precos-e-clientes/)
 - [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+<!-- /arckhe-backlink:v1 -->
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
