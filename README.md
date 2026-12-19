@@ -29,9 +29,9 @@ EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o sim
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/)
-- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
 <!-- /arckhe-backlink:v1 -->
 
 ---
